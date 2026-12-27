@@ -47,6 +47,10 @@ double as visual anchors when skimming).
   Prefer composition; show the "before/after" so the pattern's value is visible.
 - **Tone:** direct and encouraging. Short sentences. The goal is *understanding*, then *applying*.
 - **Always show the "before."** A pattern only makes sense against the problem it solves.
+- **Longer code is tested.** Put it into `samples/` and mark the place with
+  `<!-- sample: File.cs::TypeOrMethod -->`. `python -I scripts/sync_snippets.py` fills it in.
+- **Current versions.** Examples target the current .NET LTS. Check licences and defaults against the
+  official docs, and label anything newer.
 
 ---
 

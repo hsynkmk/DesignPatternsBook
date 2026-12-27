@@ -21,7 +21,7 @@ This isn't an alphabetical reference — it's an **ordered curriculum**. The fol
 | **01** | [Creational](01-Creational/README.md) | Factory Method, Abstract Factory, Builder, Prototype, Singleton | *How objects are made* |
 | **02** | [Structural](02-Structural/README.md) | Adapter, Facade, Decorator, Proxy, Composite, Bridge, Flyweight | *How objects are composed* |
 | **03** | [Behavioral](03-Behavioral/README.md) | Strategy, Observer, Command, State, Iterator, and more | *How objects communicate* |
-| **04** | [Modern & Enterprise](04-Modern-and-Enterprise/README.md) | DI, Repository/Unit of Work, CQRS, Null Object, Specification | Patterns seniors use daily that GoF predates |
+| **04** | [Modern & Enterprise](04-Modern-and-Enterprise/README.md) | DI, Composition Root, Lifetimes, Repository/Unit of Work, CQRS, Specification, Options, Operation Result, Mapping, REPR, and more | Patterns seniors use daily that GoF predates |
 | **05** | [Practice & Beyond](05-Practice-and-Beyond/README.md) | Anti-patterns, choosing a pattern, study plan | Applying it all wisely |
 
 The **23 classic GoF patterns** (Creational + Structural + Behavioral) are all here — including
@@ -56,7 +56,22 @@ with solutions** → takeaways. See [TEMPLATE.md](TEMPLATE.md) for the full spec
 
 ---
 
+## 🧪 Run the Samples
+
+The code of the newer chapters (04/06–12) lives in [samples/](samples/README.md), with tests. You need
+the .NET 10 SDK or later.
+
+```bash
+cd samples
+dotnet test
+```
+
+---
+
 ## 🤝 Contributing
 
 PRs welcome. New content must follow [TEMPLATE.md](TEMPLATE.md) so the learning curve stays
-consistent. Open an issue first for anything large.
+consistent. Open an issue first for anything large. Before you send it, run
+`python -I scripts/check_links.py` and `python -I scripts/sync_snippets.py`.
+
+The [Archive](Archive) folder holds the first, shorter version of these notes. It's no longer updated.
